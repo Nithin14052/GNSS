@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+web/node_modules/
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+web/dist/
+
+# Large datasets
+gnss_features.csv
+GNSS_Dataset_Cleaned.csv
+gnss_clean_15min.csv
+
+# Intermediate experimental data
+*_results_raw.csv
+*.npz
+*_trial.pt
+
+# Archives
+*.zip
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local backup and audit files
+*_verified.jsx
+*_verified.css
+*_before_adaptive.*
+backup_integrity_report.csv
+
+# Editor files
+.vscode/
+.idea/

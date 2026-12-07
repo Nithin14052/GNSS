@@ -1,0 +1,9 @@
+GNSS Final v1.0
+Freeze date: 2026-12-07
+Python: Python 3.10.11
+Node: v26.8.1
+npm: 11.19.0
+PyTorch: 2.14.1+cpu
+CUDA available: False
+Backend port: 8001
+Frontend port: 5173

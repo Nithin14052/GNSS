@@ -1,0 +1,5 @@
+target,widen_factor,coverage_before,coverage_after
+Radial_error_m,1.361,0.853,0.946
+AlongTrack_error_m,2.875,0.597,0.934
+CrossTrack_error_m,1.468,0.809,0.931
+Clock_error_ns,2.468,0.635,0.958

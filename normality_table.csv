@@ -1,0 +1,17 @@
+target,horizon,mean,skew,ex_kurtosis,shapiro_W
+Radial_error_m,15min,-0.0004,0.817,5.6,0.9452
+Radial_error_m,1h,0.0149,0.598,2.6,0.9735
+Radial_error_m,6h,-0.014,0.428,1.811,0.9821
+Radial_error_m,24h,-0.001,0.218,1.207,0.9902
+CrossTrack_error_m,15min,0.0447,0.203,2.494,0.9726
+CrossTrack_error_m,1h,0.0445,-0.152,1.477,0.9863
+CrossTrack_error_m,6h,0.045,0.048,0.764,0.9953
+CrossTrack_error_m,24h,0.0426,0.167,0.846,0.9941
+AlongTrack_error_m,15min,0.0096,-5.008,45.905,0.6236
+AlongTrack_error_m,1h,0.0784,-2.668,21.458,0.7508
+AlongTrack_error_m,6h,-0.0139,-2.119,14.894,0.8356
+AlongTrack_error_m,24h,-0.1185,-0.948,4.534,0.9469
+Clock_error_ns,15min,-0.3573,0.351,7.263,0.8784
+Clock_error_ns,1h,-0.2848,1.161,17.601,0.8853
+Clock_error_ns,6h,-0.0204,0.181,1.603,0.9838
+Clock_error_ns,24h,0.5781,0.254,1.047,0.9901
